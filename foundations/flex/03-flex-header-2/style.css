@@ -46,3 +46,36 @@ a {
 ul {
   list-style-type: none;
 }
+
+
+/*  meikän */
+.header {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  
+}
+
+
+
+ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 16px;
+}
+
+.vasen  {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  
+}
+.oikea {
+  display: flex;
+  color: red;
+  gap: 16px;
+}
+

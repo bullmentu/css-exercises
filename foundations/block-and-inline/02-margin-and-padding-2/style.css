@@ -7,14 +7,44 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 5px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  
+}
+
+.card .title {
+  text-align: left;
+  font-size: 20px;
+  margin-bottom: 8px;
+  padding: 10px;
+  font-size: 16px;
+}
+.card .content {
+  text-align: left;
+  margin-bottom: 8px;
+  padding: 10px;
+  
+}
+
+.card .button-container {
+
+   
+   padding-top: 5px;
+   padding-bottom: 5px;  
+  text-align: center;
 }
 
 button {
   background: white;
+  display: block;
+  margin: 0 auto;
+  padding: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  
 }
