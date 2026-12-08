@@ -16,6 +16,7 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 10px 15px;
 }
 
 input {
@@ -23,4 +24,82 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+/* meikä*/
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  
+}
+
+.content {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 20px;
+}
+
+.buttons.button {
+  width: 500px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+  margin-top: auto;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eeeeee;
+  padding: 10px;
+}
+
+
+
+.left-links {
+  display: flex;
+  flex-direction: row;
+  
+  gap: 50px;
+  
+}
+
+.right-links {
+  display: flex;
+  flex-direction: row;
+  
+  gap: 50px;
+}
+
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  
+  padding: 0;
+  
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+ 
+}
+
+a:link {
+  display: flex;
+  text-decoration: none;
+  color: grey;
 }
